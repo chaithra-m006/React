@@ -1,0 +1,118 @@
+*{
+  font-family:'Times New Roman', Times, serif;
+  margin:0;
+}
+
+.parent{
+  
+  display:inline-block;
+  gap:30px;
+  text-align: center;
+  align-items: center;
+  padding:20px;
+  background-color:rgb(161, 161, 161);
+  color:black;
+  border-radius:20px;
+border:2px solid #fff;
+  
+}
+
+
+.card{
+height: 350px;
+width:280px;
+background-color:#fff;
+border-radius:30px;
+color:black;
+display:flex;
+flex-direction:column;
+justify-content: space-between;
+}
+.card .top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:30px;
+} 
+.top img {
+height:30px;
+width:30px;
+border-radius:50%;
+border:2px solid #0f0d0d;
+}
+  
+.top button{
+  display:flex;
+  align-items:center;
+  width:fit-content;
+  padding:6px 8px;
+  border:1px solid #fff;
+  font-size:13px;
+  border-radius:5px;
+  color:#fff;
+  gap:3px;
+  background-color:#000000;
+  font-weight:bold;
+}
+
+.bottom{
+  display:flex;
+
+  justify-content:space-between;
+  border-top:1px solid #fff;
+  padding:10px 0;
+  
+}
+.center{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  text-align:left;
+  gap:8px;
+  margin-left: 50px;
+
+}
+.center h3{
+  font-size:25px;
+  font-weight:500;
+}
+.center h3 span{
+  font-size:10px;
+  font-weight:400;
+  color:#8b8b8b;
+}
+.center h2{
+  font-size:20px;
+
+}
+.center .tag{
+  display:flex;
+  gap:5px;
+
+}
+.center .tag h4 ,h5{
+  font-size:14px;
+  background-color:#dadada;
+  padding:3px 5px;
+  border-radius:5px;
+  margin-left:10px;
+}
+.apply button{
+    width:fit-content;
+  padding:5px;
+border-radius:10px;
+  font-size:13px;
+  border-radius:5px;
+  color:#fff;
+  background-color:#0b0b0b;
+  font-weight:bold;
+  margin-right:20px;
+}
+.location{
+  margin-left:30px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  text-align:left;
+  padding:5px;
+}
